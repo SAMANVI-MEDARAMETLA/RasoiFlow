@@ -1,0 +1,6 @@
+{
+  "name": "RasoiFlow",
+  "description": "AI-powered multilingual voice-first restaurant operating system for Indian restaurants, biryani outlets, QSRs, and cloud kitchens.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
